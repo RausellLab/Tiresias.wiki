@@ -1,4 +1,3 @@
-## Prepare your data
 - Disease gene list
 - Test (hold-out) set of disease genes (optional)
 - Any user-provided or already supplied networks (optional)
