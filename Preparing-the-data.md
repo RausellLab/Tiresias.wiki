@@ -4,7 +4,7 @@
 - Any user-provided or already supplied extra features (optional)  
 
 1. Map the genes of all pre-requisites to the index number of each gene provided in the file _our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_. The disease gene list has the form of the entire protein coding gene list with 2 columns: (a) the index numbers of genes, and (b) the labels corresponding to the disease gene list (0 for non-included genes, 1 for disease genes).
-    > See _train_node_labels.tsv_ as example.
+    > See [_train_node_labels.tsv_](../blob/master/data/train_node_labels.tsv) as example.
  
    In R:
    
