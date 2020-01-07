@@ -32,7 +32,7 @@ Columns:
 
 
 ## 2) Gene features
-   Following the concept of incorporating as much relevant available data for the genes as possible into the learning process, Tiresias offers the option to add gene information not included in networks. Quantitative features are introduced as node attributes. The features provided are pLI scores, GERP scores, RVIS scores, dn/ds scores, gene age, in vivo essentiality of genes and gene damage index. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Following the concept of incorporating as much relevant available data for the genes as possible into the learning process, Tiresias offers the option to add gene information not included in networks. Quantitative features are introduced as node attributes. The features provided are pLI scores, GERP scores, RVIS scores, dn/ds scores, gene age, in vivo essentiality of genes and gene damage index. 
 
 ## 3) Networks
 - **Protein-Protein Interactions (PPI) network**  
