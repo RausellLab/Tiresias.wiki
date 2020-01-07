@@ -4,7 +4,7 @@
         - edge lists: networks  
         - node attributes: extra gene features  
         - train_node_labels: labeled protein coding gene list  
-        - test_node_labels (optional): same as above with labels from the test set
+        - test_node_labels (optional): same as above with labels from the test set  
    c) Your choice of models to run: True, for running False, for dropping
 
 ## 2) Edit the Makefile (if needed):
