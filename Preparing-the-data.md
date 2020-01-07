@@ -21,9 +21,9 @@
     Disease_gene_list[c("Gene_ID","Gene",)])] <- NULL
     ```
 
-1. Repeat mapping for the test (hold-out) set when applicable.
+1. Repeat mapping for the test (hold-out) set when applicable
 
-1. Repeat for the networks.
+1. Repeat for the networks  
 For user-provided networks that are in the form of 3 columns: Gene1, Gene2, weight. Supplied networks are prepared and ready to be used. Load your networks as above and match indexed genes to the 2 gene columns, set column names as “src”, “dst”, “weight”, and remove signed weights. Keep only rows where gene names have an index number.  
     ```R
     Network1$src <- protein_coding_genes$index[match(Network1$Gene1,protein_coding_genes$Gene)] 
