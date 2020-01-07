@@ -6,11 +6,11 @@ Columns:
     - Gene_ID: GRCh37 Ensembl gene stable ID of the 20760  
     - index: 0-20759, increasing number-coding of each Gene_ID  
 
-    Protein coding genes were extracted from GRCh37 Ensembl and HGCN genes, accessed on 19/7/2018. GRCh37 Ensembl gene stable IDs were filtered for protein coding genes (having a protein stable ID), and also for chromosomes 1 to 22, X, and Y. HGCN download included all protein coding genes and filtered for non-duplicated approved symbols, and for chromosomes 1 to 22, X, and Y. The Ensembl gene stable IDs were mapped to the approved HGCN gene names. We then added the Ensembl gene stable IDs for any synonymous gene names from our HGCN table that matched the Ensembl gene names. The resulting table (our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv) contains the gene index number, gene names, Ensembl stable IDs, approved HGCN names with all synonyms (58748 HGCN gene names to 20760 protein coding Ensembl gene IDs) forming the list of our protein coding genes. We end up with our protein coding gene table of 20760 gene stable IDs. 
+    Protein coding genes were extracted from GRCh37 Ensembl and HGCN genes, accessed on 19/7/2018. GRCh37 Ensembl gene stable IDs were filtered for protein coding genes (having a protein stable ID), and also for chromosomes 1 to 22, X, and Y. HGCN download included all protein coding genes and filtered for non-duplicated approved symbols, and for chromosomes 1 to 22, X, and Y. The Ensembl gene stable IDs were mapped to the approved HGCN gene names. We then added the Ensembl gene stable IDs for any synonymous gene names from our HGCN table that matched the Ensembl gene names. The resulting table (_our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_) contains the gene index number, gene names, Ensembl stable IDs, approved HGCN names with all synonyms (58748 HGCN gene names to 20760 protein coding Ensembl gene IDs) forming the list of our protein coding genes. We end up with our protein coding gene table of 20760 gene stable IDs. 
     The user can provide their own full list of genes, indexed anew, with the index respected in all other input data files (edgelists, disease and test set gene lists).
 
 - **Disease gene list**  
-labeled our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv 
+labeled our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv   
 ex. train_node_labels.tsv: dummy disease gene list  
 Columns:  
     - node: indexed gene name of the 20760 protein coding genes  
@@ -32,7 +32,19 @@ Columns:
 
 
 ## 2) Gene features
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Following the concept of incorporating as much relevant available data for the genes as possible into the learning process, Tiresias offers the option to add gene information not included in networks. Quantitative features are introduced as node attributes. The features provided are pLI scores, GERP scores, RVIS scores, dn/ds scores, gene age, in vivo essentiality of genes and gene damage index. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Following the concept of incorporating as much relevant available data for the genes as possible into the learning process, Tiresias offers the option to add gene information not included in networks. Quantitative features are introduced as node attributes. The features provided are pLI scores, GERP scores, RVIS scores, dn/ds scores, gene age, in vivo essentiality of genes and gene damage index.
+
+ 
+| Attributes           | Source                 |
+|----------------------|------------------------|
+| gene age             | Popadin et al., 2014   |
+|  GDI                 | Itan et al., 2015      |
+| GWAS_Mpval           | MacArthur et al., 2016 |
+| in vivo essentiality | Chen et al., 2016      |
+| ncGERP               | Davydov et al, 2010    |
+| pLI                  | Lek et al., 2016       |
+| RVIS percentile      | Petrovski et al., 2015 |
+| slr dnds             | Rausell et al., 2014   |
 
 ## 3) Networks
 - **Protein-Protein Interactions (PPI) network**  
