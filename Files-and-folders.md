@@ -6,9 +6,9 @@
 * `src`:	core code of Tiresias. Includes all models, bagging, LOOCV, artifacts folder creation (intermediate files), mlruns visualization folder creation (AUC of the cumulative distribution curve, positive label ranks, assessment metrics such as Wilcoxon rank-sum and signed-rank, Pearson’s and Spearman’s coefficients). 
 
 ## List of pipeline files
-* [`README`](../blob/master/): 	instructions for Tiresias installation and use.
+* [`README`](../blob/master/README.md): 	instructions for Tiresias installation and use.
 
-* [`config.yml`](../blob/master/): 	file to be user-update with the relevant system resources, input files paths, and the methods selection.
+* [`config.yml`](../blob/master/config.yml): 	file to be user-update with the relevant system resources, input files paths, and the methods selection.
 
 * [`Makefile`](../blob/master/): 	all available steps of the run, the pipeline of Tiresias.
 
