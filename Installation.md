@@ -24,7 +24,7 @@ Run test with the dummy data provided to make sure Tiresias is ready to use:
 `make pipeline`
 
 See the results (with MLFlow: https://mlflow.org/):  
-`mlflow ui`
+`mlflow ui`  
 Go to **http://localhost:5000/** in your web browser.
 
 Once you're done, clean up the intermediary and output files created by the pipeline, otherwise your outputs from your next run will end up being mixed with the run before:  
