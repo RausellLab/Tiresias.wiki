@@ -10,22 +10,22 @@
 
 * [`config.yml`](../blob/master/config.yml): 	file to be user-update with the relevant system resources, input files paths, and the methods selection.
 
-* [`Makefile`](../blob/master/): 	all available steps of the run, the pipeline of Tiresias.
+* [`Makefile`](../blob/master/Makefile): 	all available steps of the run, the pipeline of Tiresias.
 
-* [`environment.yml`](../blob/master/): 	dependencies of the run.
+* [`environment.yml`](../blob/master/environment.yml): 	dependencies of the run.
 
-* [`data/node_attributes`](../blob/master/): 	optional extra node features file- already provided or user-provided.
+* [`data/node_attributes`](../blob/master/data/node_attributes.tsv): 	optional extra node features file- already provided or user-provided.
 
-* [`train_node_labels`](../blob/master/): file with all protein coding genes and their corresponding label according to the disease gene list. A tab-delimited file with 2 columns: node and label. Node is the index number of the indexed protein coding gene list (), and label is 0 for genes not included in the disease gene list, and 1 for these that are.
+* [`data/train_node_labels`](../blob/master/train_node_labels.tsv): file with all protein coding genes and their corresponding label according to the disease gene list. A tab-delimited file with 2 columns: node and label. Node is the index number of the indexed protein coding gene list (), and label is 0 for genes not included in the disease gene list, and 1 for these that are.
 
-* [`test_node_labels`](../blob/master/):	optional file similar to the above (train_node_labels) but where the labels are 0 for genes not included in the test set gene list, and 1 for these that are.
+* [`data/test_node_labels`](../blob/master/data/test_node_labels.tsv):	optional file similar to the above (train_node_labels) but where the labels are 0 for genes not included in the test set gene list, and 1 for these that are.
 
 * [`data/edge_lists/layer*.tsv`](../blob/master/data/edge_lists/layer_0.tsv): 	network examples. Each network is in a tab-delimited file with 3 columns: src, dst, weight. Unweighted networks need to be weighted (1 as weight of each edge).
-* [`parameters/features`](../blob/master/parameters/features):	file with random walks and skip gram (embeddings) parameters.
+* [`parameters/features`](../blob/master/parameters/features.json):	file with random walks and skip gram (embeddings) parameters.
 
-* [`models_validation`](../blob/master/models_validation):	file with all model parameters for the runs of the validation step of the pipeline, the run on the disease gene list.  
+* [`models_validation`](../blob/master/models_validation.json):	file with all model parameters for the runs of the validation step of the pipeline, the run on the disease gene list.  
 
-* [`models_test`](../blob/master/models_test):	file with all model parameters for the runs for the optional test step of the pipeline, the run on the test set gene list.  
+* [`models_test`](../blob/master/models_test.json):	file with all model parameters for the runs for the optional test step of the pipeline, the run on the test set gene list.  
 
 ## List of model configurations  
   
