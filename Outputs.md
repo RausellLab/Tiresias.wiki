@@ -3,8 +3,9 @@
 Connect to MLflow:  
 `mlflow ui -p 5000`  
 Open internet browser on the following address:http://localhost:5000/  
-### 2. Ranked model performances:  
-Ranked model performances based on the AUC of the cumulative curve, with all the run details per model can be found in files “loocv_best-runs-by-model” for LOOCV results and in files “test_best-runs-by-model” for the test run results, in directory: /reports
+### 2. Model performances and parameters:  
+Model performances based on the AUC of the cumulative curve, with all the run parameters per model can be found in files “loocv_best-runs-by-model” for LOOCV results and in files “test_best-runs-by-model” for the test run results, in directory: /reports
+
 ### 3. Gene rankings:  
 Ranking results of the LOOCV of the unlabeled genes can be found in the file “predictions” in directory: /reports
 
