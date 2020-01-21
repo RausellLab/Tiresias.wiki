@@ -12,13 +12,13 @@ In order to use part of the provided pipeline, remove the part you do not want t
 For example, if you do not have a test set: 
 
 ```bash
-````
 `.PHONY: pipeline`
-````
 `pipeline:       ## Run the whole pipeline.`
-````
         `$(MAKE) data random-walks embeddings validation test predict`
+````
 becomes
+```bash
 `.PHONY: pipeline`
 `pipeline:       ## Run the whole pipeline.`
         `$(MAKE) data random-walks embeddings validation predict`
+````
