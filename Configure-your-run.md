@@ -22,3 +22,6 @@ becomes
 `pipeline:       ## Run the whole pipeline.`
         `$(MAKE) random-walks embeddings validation test predict`
 ````
+
+## 3) Hyperparameters search
+Hyperparameters can be customized for each model by modifying the _features.json_, _models_validation.json_, _models_test.json_, in the /_parameters_ folder. Models can be optimized based on the available computational resources in terms of run time and based on each targeted disease. The size of the search space depends on the computational and time resources of the user. 
