@@ -1,24 +1,24 @@
 ## List of pipeline folders
-* `data`: 	input datasets (networks in edge_lists, extra node features optionally (node_attributes), and the labeled protein coding genes based on the disease gene list (train_node_labels) and optionally the test set genes (test_node_labels).
+* `data`: 	input datasets (networks in _edge_lists_, extra node features optionally (_node_attributes_), and the labeled protein coding genes based on the disease gene list (_train_node_labels_) and optionally the test set genes (_test_node_labels_).
 
 * `parameters`:	parametrization of the models.
 
-* `src`:	core code of Tiresias. Includes all models, bagging, LOOCV, artifacts folder creation (intermediate files), mlruns visualization folder creation (AUC of the cumulative distribution curve, positive label ranks, assessment metrics such as Wilcoxon rank-sum and signed-rank, Pearson’s and Spearman’s coefficients). 
+* `src`:	core code of _Tiresias_. Includes all models, bagging, LOOCV, _artifacts_ folder creation (intermediate files), _mlruns_ visualization folder creation (AUC of the cumulative distribution curve, ranking of unlabeled nodes, assessment metrics such as Spearman’s coefficient). 
 
 ## List of pipeline files
-* [`README`](../blob/master/README.md): 	instructions for Tiresias installation and use.
+* [`README`](../blob/master/README.md): 	instructions for _Tiresias_ installation and use.
 
 * [`config.yml`](../blob/master/config.yml): 	file to be user-update with the relevant system resources, input files paths, and the methods selection.
 
-* [`Makefile`](../blob/master/Makefile): 	all available steps of the run, the pipeline of Tiresias.
+* [`Makefile`](../blob/master/Makefile): 	all available steps of the run, the pipeline of _Tiresias_.
 
 * [`environment.yml`](../blob/master/environment.yml): 	dependencies of the run.
 
 * [`data/node_attributes`](../blob/master/data/node_attributes.tsv): 	optional extra node features file- already provided or user-provided.
 
-* [`data/train_node_labels`](../blob/master/data/train_node_labels.tsv): file with all protein coding genes and their corresponding label according to the disease gene list. A tab-delimited file with 2 columns: node and label. Node is the index number of the indexed protein coding gene list (), and label is 0 for genes not included in the disease gene list, and 1 for these that are.
+* [`data/train_node_labels`](../blob/master/data/train_node_labels.tsv): file with all protein coding genes and their corresponding label according to the disease gene list. A tab-delimited file with 2 columns: node and label. Node is the index number of the indexed protein coding gene list (), and label is 0 for genes not included in the _disease gene list_, and 1 for these that are.
 
-* [`data/test_node_labels`](../blob/master/data/test_node_labels.tsv):	optional file similar to the above (train_node_labels) but where the labels are 0 for genes not included in the test set gene list, and 1 for these that are.
+* [`data/test_node_labels`](../blob/master/data/test_node_labels.tsv):	optional file similar to the above (_train_node_labels_) but where the labels are 0 for genes not included in the _test set gene list_, and 1 for these that are.
 
 * [`data/edge_lists/layer*.tsv`](../blob/master/data/edge_lists/layer_0.tsv): 	network examples. Each network is in a tab-delimited file with 3 columns: src, dst, weight. Unweighted networks need to be weighted (1 as weight of each edge).
 * [`parameters/features`](../blob/master/parameters/features.json):	file with random walks and skip gram (embeddings) parameters.
