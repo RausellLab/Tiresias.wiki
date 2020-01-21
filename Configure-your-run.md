@@ -9,7 +9,7 @@
 
 2) If needed, edit the _Makefile_: 
 In order to use part of the provided pipeline, remove the part you do not want to use from the last line. 
-For example, if you do not have a test set: 
+For example, if you have already run the data preparation step: 
 
 ```bash
 `.PHONY: pipeline`
@@ -20,5 +20,5 @@ becomes
 ```bash
 `.PHONY: pipeline`
 `pipeline:       ## Run the whole pipeline.`
-        `$(MAKE) data random-walks embeddings validation predict`
+        `$(MAKE) random-walks embeddings validation test predict`
 ````
