@@ -1,4 +1,6 @@
-## 1) Gene sets
+## 1) Gene sets  
+In the folder [_example_/]() you will find the following 3 files. The first file is a file that can be used by the user to index their own networks and disease/test gene lists. The other 2 are an example of input _train_node_labels_ and _test_node_labels_ files for our disease-example, the primary immunodeficiencies (PIDs).  
+
 - **Protein coding genes**  
 _our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_   
 Columns:   
@@ -6,30 +8,32 @@ Columns:
     - _Gene_ID_: GRCh37 Ensembl gene stable ID of the 20760  
     - _index_: 0-20759, increasing number-coding of each Gene_ID  
 
-    Protein coding genes were extracted from GRCh37 Ensembl and HGCN genes, accessed on 19/7/2018. GRCh37 Ensembl gene stable IDs were filtered for protein coding genes (having a protein stable ID), and also for chromosomes 1 to 22, X, and Y. HGCN download included all protein coding genes and filtered for non-duplicated approved symbols, and for chromosomes 1 to 22, X, and Y. The Ensembl gene stable IDs were mapped to the approved HGCN gene names. We then added the Ensembl gene stable IDs for any synonymous gene names from our HGCN table that matched the Ensembl gene names. The resulting table (_our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_) contains the gene index number, gene names, Ensembl stable IDs, approved HGCN names with all synonyms (58748 HGCN gene names to 20760 protein coding Ensembl gene IDs) forming the list of our protein coding genes. We end up with our protein coding gene table of 20760 gene stable IDs. 
+    Protein coding genes were extracted from GRCh37 Ensembl and HGCN genes, accessed on 19/7/2018. GRCh37 Ensembl gene stable IDs were filtered for protein coding genes (having a protein stable ID), and also for chromosomes 1 to 22, X, and Y. HGCN download included all protein coding genes and filtered for non-duplicated approved symbols, and for chromosomes 1 to 22, X, and Y. The Ensembl gene stable IDs were mapped to the approved HGCN gene names. We then added the Ensembl gene stable IDs for any synonymous gene names from our HGCN table that matched the Ensembl gene names.  
+The resulting table (_our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_) contains the gene index number, Ensembl stable IDs, approved HGCN names with all synonyms (58749 HGCN gene names to 20760 protein coding Ensembl gene IDs) forming the list of our protein coding genes. We end up with our protein coding gene table of 20760 gene stable IDs.  
+
     The user can provide their own full list of genes, indexed anew, with the index respected in all other input data files (edgelists, disease and test set gene lists).
 
 - **Disease gene list**  
-_labeled our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_   
-ex. _train_node_labels.tsv_: dummy disease gene list  
+Disease gene lists are first filtered for the genes that exist in the protein coding gene list file.  
+_train_node_labels.tsv_: train disease gene list example  
 Columns:  
     - _node_: indexed gene name of the 20760 protein coding genes  
     - _label_: 1 or 0 according to whether it is on your disease gene list or not  
 
-    Disease gene lists are filtered for the genes that exist in the protein coding gene list.
+    
 
 - **Test set gene list**  
-_labeled our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_ 
-ex. test_node_labels.tsv: dummy disease gene list  
+Test set gene lists are first filtered for the genes that exist in the protein coding gene list file.  
+_test_node_labels.tsv_: test disease gene list example  
 Columns:  
     - _node_: indexed gene name of the 20760 protein coding genes  
     - _label_: 1 or 0 according to whether it is on your test set gene list or not
 
-    Test set gene lists are filtered for the genes that exist in the protein coding gene list.
+   
 
 
-## 2) Gene features
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Following the concept of incorporating as much relevant available data for the genes as possible into the learning process, Tiresias offers the option to add gene information not included in networks. Quantitative features are introduced as node attributes. The features provided are pLI scores, GERP scores, RVIS scores, dn/ds scores, gene age, in vivo essentiality of genes and gene damage index.
+## 2) Gene features  
+Following the concept of incorporating as much relevant available data for the genes as possible into the learning process, Tiresias offers the option to add gene information not included in networks. Quantitative features are introduced as node attributes. The features provided are pLI scores, GERP scores, RVIS scores, dn/ds scores, gene age, in vivo essentiality of genes and gene damage index.
 
  
 | Attributes           | Source                 |
