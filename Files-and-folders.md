@@ -1,6 +1,6 @@
 ## List of pipeline folders
 `data`: 	
-* input networks in _edge_lists/_  
+* input networks in [_edge_lists/_](../blob/master/data/edge_lists/)  
 * optional extra node features (_node_attributes_)  
 * labeled protein coding genes based on the disease gene list (_train_node_labels_)  
 * labeled protein coding genes based on the test set gene list (_test_node_labels_)
