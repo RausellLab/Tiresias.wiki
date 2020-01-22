@@ -28,4 +28,4 @@ See the results (with MLFlow: https://mlflow.org/):
 Go to **http://localhost:5000/** in your web browser.
 
 
-After having installed the _conda_ and _docker_ dependencies and cloned the _Tiresias_ git package as presented in the [README](../blob/master/README.md) file, and before running it for your disease gene list of interest, check the [Guidelines](https://github.com/RausellLab/Tiresias/wiki/Before-launching-tiresias) below and/or the longer ones following for a more comprehensive understanding of each step.
+After having installed the _conda_ and _docker_ dependencies and cloned the _Tiresias_ git package as presented in the [README](../blob/master/README.md) file, and before running it for your disease gene list of interest, check the [Guidelines](https://github.com/RausellLab/Tiresias/wiki/Before-launching-tiresias) below.
