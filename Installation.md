@@ -11,8 +11,11 @@ or
 Enter the git directory:  
 `cd Tiresias/`
 
-Setup your conda environment and activate it:  
-`conda env create -f environment.yml && conda activate tiresias`
+Setup your conda environment:  
+`conda env create -f environment.yml`
+
+Activate your conda environment:
+`conda activate tiresias`
 
 Pull node2vec docker image:  
 `make node2vec-image`
