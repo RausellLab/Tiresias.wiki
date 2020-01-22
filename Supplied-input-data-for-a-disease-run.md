@@ -1,8 +1,8 @@
 ## 1) Gene sets  
-In the folder [_example_/](https://github.com/RausellLab/Tiresias/tree/master/example) you will find the following 4 files. The first file is a file that can be used by the user to index their own networks and disease/test gene lists. The other 2 are an example of input _train_node_labels_ and _test_node_labels_ files for our disease-example, the primary immunodeficiencies (PIDs). The last one is a file with extra, qualitative features (_node_attributes.tsv_). This file is of general use and it is not filtered for any specific disease.
+In the folder [_example_/](../blob/master/example) you will find the following 4 files. The first file is a file that can be used by the user to index their own networks and disease/test gene lists. The other 2 are an example of input _train_node_labels_ and _test_node_labels_ files for our disease-example, the primary immunodeficiencies (PIDs). The last one is a file with extra, qualitative features (_node_attributes.tsv_). This file is of general use and it is not filtered for any specific disease.
 
 - **Protein coding genes**  
-[_our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_](https://github.com/RausellLab/Tiresias/blob/master/example/our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv)   
+[_our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_](../blob/master/example/our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv)   
 Columns:   
     - _Gene_: all HGCN names matching the 20760 genes (Ensembl ID-based gene total)  
     - _Gene_ID_: GRCh37 Ensembl gene stable ID of the 20760  
@@ -15,7 +15,7 @@ The resulting table (_our_protein_coding_gene_list_20760genes_all_synonyms_genen
 
 - **Disease gene list**  
 Disease gene lists are first filtered for the genes that exist in the protein coding gene list file.  
-[_train_node_labels.tsv_](https://github.com/RausellLab/Tiresias/blob/master/example/train_node_labels.tsv): train disease gene list example  
+[_train_node_labels.tsv_](../blob/master/example/train_node_labels.tsv): train disease gene list example  
 Columns:  
     - _node_: indexed gene name of the 20760 protein coding genes  
     - _label_: 1 or 0 according to whether it is on your disease gene list or not  
@@ -24,7 +24,7 @@ Columns:
 
 - **Test set gene list**  
 Test set gene lists are first filtered for the genes that exist in the protein coding gene list file.  
-[_test_node_labels.tsv_](https://github.com/RausellLab/Tiresias/blob/master/example/test_node_labels.tsv): test disease gene list example  
+[_test_node_labels.tsv_](../blob/master/example/test_node_labels.tsv): test disease gene list example  
 Columns:  
     - _node_: indexed gene name of the 20760 protein coding genes  
     - _label_: 1 or 0 according to whether it is on your test set gene list or not
@@ -48,7 +48,7 @@ Following the concept of incorporating as much relevant available data for the g
 | slr dnds             | Rausell et al., 2014   |
 
 - **Extra features file**  
-[node_attributes.tsv](https://raw.githubusercontent.com/RausellLab/Tiresias/master/example/node_attributes.tsv): extra features example. NAs are curated to the mean of column values, and standard scaling of all columns has been performed. This is an optional file. Users can introduce their own node_attributes file.  
+[node_attributes.tsv](../blob/master/example/node_attributes.tsv): extra features example. NAs are curated to the mean of column values, and standard scaling of all columns has been performed. This is an optional file. Users can introduce their own node_attributes file.  
 Columns:  
     - _node_: indexed gene name of the 20760 protein coding genes for the genes that have at least one of the features present 
     - _ attribute_0_: in vivo essentiality
