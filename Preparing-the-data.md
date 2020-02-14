@@ -34,3 +34,5 @@ For user-provided networks that are in the form of 3 columns: Gene1, Gene2, weig
     Network1['weight'] <- gsub("^-","",Network1$weight)
     Network1<- Network1 [complete.cases(Network1), ] 
     ```
+
+***Beware that the final results will be on the total number of known disease genes that exist in at least 1 of the selected networks. This is done automatically as Tiresias is launched, where disease gene lists are filtered and where the final predictions only include the rankings of these genes that were included in the selected networks. Nodes that are not linked with at least one other node in any of the selected networks cannot have confident predictions. Their prediction are random, henceforth removed from the final results.
