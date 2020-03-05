@@ -2,9 +2,8 @@
 `data`: 	
 * input networks in [_edge_lists/_](../blob/master/data/edge_lists/)  
 * optional extra node features (_node_attributes_)  
-* labeled protein coding genes based on the disease gene list (_train_node_labels_)  
-* labeled protein coding genes based on the test set gene list (_test_node_labels_)
-* indexed protein coding gene list with HGCN gene names (_Gene_), GRCh37 Ensembl gene IDs (_Gene_ID_), and index number (_our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_)
+* labeled GRCh37 Ensembl gene IDs protein coding genes based on the disease gene list (_train_node_labels_)  
+* labeled GRCh37 Ensembl gene IDs protein coding genes based on the test set gene list (_test_node_labels_)
 
 `parameters`:	parametrization of the models.
 
