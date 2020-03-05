@@ -1,6 +1,5 @@
 ## 1) Indexing
-The _Tiresias_ framework starts from a user-provided disease gene list and a number of selected networks that are either provided and/or user-provided. Before starting _Tiresias_, mapping of the user-provided lists or networks to the provided gene indexing is required. The file _our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_ includes mapping of HGCN gene names to Ensembl gene IDs to the indexing used in _Tiresias_. Map the genes from the disease gene list to the protein coding gene list, ending up with the entire protein coding gene list with only the index numbers and the labels corresponding to the disease gene list (0 for non-included genes, 1 for disease genes). See _train_node_labels.tsv_ as example. Similarly, for the test set of genes which is a set of disease genes of the same disease as the main list but not included in the main one (time-capsule evaluation).  
-All provided networks are already indexed accordingly. 
+The _Tiresias_ framework starts from a user-provided disease gene list and a number of selected networks that are either provided and/or user-provided. Mapping of the user-provided lists or networks is part of the pipeline. 
 > See [`train_node_labels.tsv`](../blob/master/example/train_node_labels.tsv) and [`test_node_labels.tsv`](../blob/master/example/test_node_labels.tsv) as example. 
  
 ## 2) Setting up the configuration file
@@ -13,6 +12,6 @@ _Tiresias_ will find the input datasets when the config.yml file is also updated
 > See [`config.yml`](../blob/master/config.yml). 
 ## 3) Setting up the makefile
 To launch _Tiresias_, a command would do the same as selecting the parts of the _Tiresias_ pipeline to run in the Makefile. 
-The entire pipeline includes loading of the data, random walks and embeddings, validation with LOOCV, testing of the selected models, and predicting the ranking of all protein coding genes in the config file. 
+The entire pipeline includes loading of the data, pre-processing, random walks and embeddings, validation with LOOCV, testing of the selected models, and predicting the ranking of all protein coding genes in the config file. 
 The entire pipeline includes loading of the data, random walks and embeddings, validation with LOOCV, testing of the selected models, and predicting the ranking of all protein coding genes in the config file. 
 > See [`makefile`](../blob/master/Makefile). 
