@@ -20,9 +20,9 @@
 
 [`data/node_attributes`](../blob/master/data/node_attributes.tsv): 	optional extra node features file- already provided or user-provided.
 
-[`data/train_node_labels`](../blob/master/data/train_node_labels.tsv): file with all protein coding genes and their corresponding label according to the disease gene list of interest. A tab-delimited file with 2 columns: _node_ and _label_. _Node_ is the index number of the indexed protein coding gene list (_our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv_, found in _data_/), and label is 0 for genes not included in the _disease gene list_, and 1 for these that are.
+[`data/train_node_labels`](../blob/master/data/train_node_labels.tsv): file with all protein coding genes and their corresponding label according to the disease gene list of interest. A file with 1 column: _node_ which is the GRCh37 Ensembl gene IDs of the disease genes of the disease of interest.  
 
-[`data/test_node_labels`](../blob/master/data/test_node_labels.tsv):	optional file similar to the above (_train_node_labels_) but where the labels are 0 for genes not included in the _test set gene list_, and 1 for these that are.
+[`data/test_node_labels`](../blob/master/data/test_node_labels.tsv): file similar to the above (_train_node_labels_) but for testing the generalisation of the trained models.  
 
 [`data/edge_lists/layer*.tsv`](../blob/master/data/edge_lists/layer_0.tsv): 	network examples. Each network is in a tab-delimited file with 3 columns: src, dst, weight. Unweighted networks need to be weighted (1 as weight of each edge).
 [`parameters/features`](../blob/master/parameters/features.json):	file with random walks and skip gram (embeddings) parameters.
