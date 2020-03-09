@@ -6,3 +6,4 @@
     * [Launch Tiresias](https://github.com/RausellLab/Tiresias/wiki/Launch-Tiresias)
     * [Outputs](https://github.com/RausellLab/Tiresias/wiki/Outputs)
   * [Supplied Input Data](https://github.com/RausellLab/Tiresias/wiki/Supplied-Input-Data)
+  * [Contact](https://github.com/RausellLab/Tiresias/wiki/Contact)
