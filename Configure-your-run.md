@@ -4,8 +4,8 @@
   - edge lists: networks  
   - node attributes: extra gene features  
   - train_node_labels: labeled protein coding gene list  
-  - test_node_labels: same as above with labels from the test set  
-
+  - test_node_labels: OPTIONAL, same as above with labels from the test set. If no test_node_labels file is indicated it will take a random sample from the train_node_labels file.
+  -test_fraction: fraction of samples from train_node_labels taken to generate the test_node_labels is such is not indicated.float from 0 to 1.
 c. Your choice of models to run: _True_, for enabling _False_, for disabling.
 
 ## 2) If needed, edit the _Makefile_: 
